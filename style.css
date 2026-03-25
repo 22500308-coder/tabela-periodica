@@ -1,0 +1,91 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+body{
+    background-color: rgb(2, 16, 2);
+}
+
+
+table{
+    border: solid 1px black;  
+    height: 100vh;
+    width: 100%;
+}
+
+
+td{
+    width: 5%;
+    height: 7vh;
+}
+
+
+.borda:hover{ border: solid;
+border-radius: 8px;
+text-align: center;
+transition: 2s;
+}
+
+
+.naometais{
+    background-color:rgb(44, 111, 70);
+    color: white;
+}
+
+
+.gasesnobres{
+    background-color: rgb(44, 111, 70);
+    color: white;
+}
+
+
+.metaistransicao{
+    background-color:rgb(44, 111, 70);
+    color: white;
+}
+
+
+.metaisalcalinos{
+    background-color: green;
+    color: white;
+}
+
+
+.metaisalcalinosterroros{
+    background-color:green;
+    color: white;
+}
+
+
+.outrosmetais{
+    background-color: green;
+    color: white;
+}
+
+
+.semimetais{
+    background-color:green;
+    color: white;
+}
+
+
+.halogenios{
+    background-color: green;
+    color: white;
+}
+
+
+.latanideos{
+    background-color: green;
+    color: white;
+}
+.actinidios{
+    background-color: #387650;
+    color: white;
+}
+div {
+    text-align: left;
+}
